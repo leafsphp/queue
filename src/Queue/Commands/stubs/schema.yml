@@ -14,3 +14,4 @@ columns:
   status:
     type: string
     length: 50
+timestamps: false
